@@ -1,27 +1,27 @@
-*{
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
   font-family: "Poppins", sans-serif;
   font-family: "Kantumruy Pro", "Khmer OS Battambang", "Khmer OS", sans-serif;
 }
-body{
+body {
   max-width: 100%;
   flex-wrap: wrap;
   overflow-x: hidden;
-  background: linear-gradient(to right,#232526,#414345);
+  background: linear-gradient(to right, #232526, #414345);
 }
-.header{
+.header {
   display: flex;
   flex-direction: row;
   margin-top: 50px;
 }
-.btn-back img{
+.btn-back img {
   width: 40px;
   margin-left: 30px;
   margin-right: 50px;
 }
-.header h1{
+.header h1 {
   font-size: 2rem;
   color: #fff;
   text-shadow: 0 4px 20px #fff;
@@ -34,11 +34,14 @@ body{
   padding: 10px;
   color: #fff;
 }
-.tutorial-main-title h2,p{
-  margin-top:20px;
+.tutorial-main-title h2,
+p {
+  margin-top: 20px;
 }
-.step-card h3, ul,li{
-  margin-top:20px;
+.step-card h3,
+ul,
+li {
+  margin-top: 20px;
 }
 
 code.language-cpp {
@@ -58,7 +61,7 @@ code.language-cpp {
   padding-bottom: 20px;
 }
 
-.concept-card h4, 
+.concept-card h4,
 .concept-card p {
   margin-top: 15px;
   margin-left: 15px;
