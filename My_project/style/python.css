@@ -1,0 +1,187 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  font-family: "Kantumruy Pro", "Khmer OS Battambang", "Khmer OS", sans-serif;
+}
+body{
+  max-width: 100%;
+  flex-wrap: wrap;
+  overflow-x: hidden;
+  background: linear-gradient(to right,#232526,#414345);
+}
+.header{
+  display: flex;
+  flex-direction: row;
+  margin-top: 50px;
+}
+.btn-back img{
+  width: 40px;
+  margin-left: 30px;
+  margin-right: 50px;
+}
+
+.header h1{
+  font-size: 2rem;
+  color: #fff;
+  text-shadow: 0 4px 20px #fff;
+}
+.python-tutorial-section {
+  width: 90%;
+  max-width: 1100px;
+  margin: 80px auto;
+  padding: 20px;
+  font-family: "Poppins", "Kantumruy Pro", sans-serif; /* Fallback for clean Khmer fonts */
+  color: #fff;
+}
+
+.tutorial-main-title {
+  text-align: center;
+  margin-bottom: 40px;
+  font-family: "Outfit", sans-serif;
+}
+
+.tutorial-main-title h2 {
+  font-size: 2rem;
+  color: #fff;
+  text-shadow: 0px 0px 20px rgba(255, 255, 255, 0.2);
+  margin-bottom: 12px;
+}
+
+.tutorial-main-title p {
+  font-size: 1rem;
+  color: #cbd5e1;
+}
+
+.second-title {
+  margin-top: 80px;
+}
+
+/* --- Steps Setup (Section 1) --- */
+.steps-container {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.step-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 25px;
+}
+
+.step-card.highlight {
+  border: 1px solid #e74c3c; /* Gives a distinct alert border to the critical path checkbox step */
+  background: rgba(231, 76, 60, 0.05);
+}
+
+.step-card h3 {
+  font-size: 1.25rem;
+  color: #00d2fc;
+  margin-bottom: 15px;
+}
+
+.step-card ul {
+  padding-left: 20px;
+}
+
+.step-card ul li {
+  margin-bottom: 10px;
+  line-height: 1.7;
+  color: #e2e8f0;
+}
+
+.step-card a {
+  color: #1f9cea;
+  text-decoration: none;
+}
+
+.step-card a:hover {
+  text-decoration: underline;
+}
+
+.success-note {
+  color: #2ecc71;
+  font-weight: 500;
+  margin-top: 10px;
+}
+
+/* --- Grid Layout for Basics (Section 2) --- */
+.concepts-grid {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap; /* Essential to handle mobile screen responsiveness seamlessly */
+  justify-content: center;
+  gap: 30px;
+}
+
+.concept-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid #1f9cea;
+  border-radius: 16px;
+  width: calc(50% - 15px); /* Creates a clean 2-column layout on computers */
+  min-width: 300px; /* Forces stack to 1 column gracefully on mobile viewport sizes */
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Special helper class to make the long loops layout stretch across full width */
+.concept-card.full-width {
+  width: 100%;
+}
+
+.concept-card h4 {
+  font-size: 1.2rem;
+  color: #00d2fc;
+  margin-bottom: 15px;
+}
+
+.concept-card p {
+  font-size: 0.95rem;
+  color: #cbd5e1;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+/* --- Beautiful Code Elements Styling --- */
+pre {
+  background: #0f172a;
+  padding: 15px;
+  border-radius: 8px;
+  border-left: 4px solid #1f9cea;
+  overflow-x: auto; /* Adds explicit horizontal scrolling inside code blocks if strings grow too wide */
+  margin-top: auto; /* Pins sample boxes clean at card bottoms */
+}
+
+code {
+  font-family: "Consolas", "Courier New", Courier, monospace;
+  font-size: 0.9rem;
+}
+
+code.language-python {
+  color: #a7f3d0; /* Soft green terminal text color format */
+}
+
+code.language-bash {
+  color: #fef08a; /* Soft yellow syntax output */
+}
+
+/* Inline code highlight handler */
+p code {
+  background: rgba(0, 0, 0, 0.3);
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: #ff79c6;
+}
+
+/* --- Small Mobile Tweak --- */
+@media (max-width: 768px) {
+  .concept-card {
+    width: 100%; /* Drops all cards gracefully into a balanced full-width layout profile on standard phones */
+  }
+}

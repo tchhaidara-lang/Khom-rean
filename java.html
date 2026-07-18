@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>java.khomrean.com</title>
+  <link rel="icon" href="/My_project/img/icon/java.png">
+  <link rel="stylesheet" href="My_project/style/java.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="btn-back">
+      <img src="/My_project/img/btn/back.png" alt="back">
+    </a>
+    <h1>
+      JAVA
+    </h1>
+  </header>
+  <main>
+    <!-- ================= JAVA TUTORIAL SECTION ================= -->
+<section class="css-tutorial-section">
+  
+  <!-- Main Section Title -->
+  <div class="tutorial-main-title">
+    <h2> ផ្នែកទី ៤៖ របៀបទាញយក និងដំឡើង Java គ្រឹះ</h2>
+    <p>ណែនាំពីជំហានទាញយកកម្មវិធីចាំបាច់ និងការសរសេរកូដ Java ដំបូងបង្អស់របស់អ្នក</p>
+  </div>
+
+  <!-- Installation Steps Container -->
+  <div class="steps-container">
+    <div class="step-card">
+      <h3>ជំហានទី ១៖ ទាញយក Java Development Kit (JDK)</h3>
+      <ul>
+        <li>ចូលទៅកាន់គេហទំព័រផ្លូវការរបស់ Oracle ឬស្វែងរកគ្រឹះស្ថានបើកចំហរដូចជា <a href="https://www.oracle.com/java/technologies/downloads/" target="_blank">oracle.com/java</a>។</li>
+        <li>ជ្រើសរើសប្រភេទប្រព័ន្ធប្រតិបត្តិការរបស់អ្នក (Windows, macOS ឬ Linux) រួចទាញយកជំនាន់ចុងក្រោយបង្អស់ (ឧទាហរណ៍៖ JDK 21 ឬ JDK ចុងក្រោយ)។</li>
+      </ul>
+    </div>
+
+    <div class="step-card highlight">
+      <h3>ជំហានទី ២៖ ដំឡើងកម្មវិធីសរសេរកូដ (IDE)</h3>
+      <ul>
+        <li>បន្ទាប់ពីដំឡើង JDK ជោគជ័យ អ្នកត្រូវមានកម្មវិធីសម្រាប់សរសេរកូដងាយស្រួល។</li>
+        <li>អ្នកអាចប្រើប្រាស់ <strong>Visual Studio Code (VS Code)</strong> ដោយដំឡើង Extension "Extension Pack for Java" ឬប្រើប្រាស់កម្មវិធីជំនាញដូចជា <strong>IntelliJ IDEA (Community Edition)</strong>។</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Core Coding Concepts Grid -->
+  <div class="concepts-grid">
+    
+    <!-- Concept 1 -->
+    <div class="concept-card">
+      <h4>1. រចនាសម្ព័ន្ធកូដដំបូង (Hello World)</h4>
+      <p>នៅក្នុងភាសា Java រាល់កូដទាំងអស់ត្រូវតែស្ថិតនៅក្នុង <strong>Class</strong> ហើយឈ្មោះ Class ត្រូវតែដូចគ្នាទៅនឹងឈ្មោះ File ។</p>
+      <pre><code class="language-java">public class Main {
+    public static void main(String[] args) {
+        System.out.println("Hello, World!");
+    }
+}</code></pre>
+    </div>
+
+    <!-- Concept 2 -->
+    <div class="concept-card">
+      <h4>2. អថេរ និងការប្រកាសប្រភេទទិន្នន័យ (Variables)</h4>
+      <p>ខុសពី Python ភាសា Java តម្រូវឱ្យអ្នកកំណត់ប្រភេទលម្អិតនៃទិន្នន័យ (Data Type) ឱ្យបានច្បាស់លាស់មុនឈ្មោះអថេរជានិច្ច។</p>
+      <pre><code class="language-java">String name = "Dara";
+int age = 20;
+double gpa = 3.75;
+boolean isStudent = true;</code></pre>
+    </div>
+
+    <!-- Concept 3 -->
+    <div class="concept-card">
+      <h4>3. លក្ខខណ្ឌត្រួតពិនិត្យ (If-Else)</h4>
+      <p>ប្រើប្រាស់ដើម្បីឱ្យកម្មវិធីដំណើរការទៅតាមលក្ខខណ្ឌដែលបានកំណត់ទុក។</p>
+      <pre><code class="language-java">int score = 85;
+
+if (score >= 50) {
+    System.out.println("You passed!");
+} else {
+    System.out.println("You failed.");
+}</code></pre>
+    </div>
+
+    <!-- Concept 4 -->
+    <div class="concept-card full-width">
+      <h4>4. រង្វិលជុំ (For Loop)</h4>
+      <p>ប្រើប្រាស់ដើម្បីបញ្ជាឱ្យកូដដដែលៗដំណើរការឡើងវិញទៅតាមចំនួនជុំជាក់លាក់។</p>
+      <pre><code class="language-java">for (int i = 0; i < 5; i++) {
+    System.out.println("Line number: " + i);
+}</code></pre>
+    </div>
+
+  </div>
+</section>
+  </main>
+</body>
+</html>

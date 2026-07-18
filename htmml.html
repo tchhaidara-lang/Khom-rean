@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>html.khomrean.com</title>
+  <link rel="icon" href="/My_project/img/icon/html.png">
+  <link rel="stylesheet" href="My_project/style/html.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="btn-back">
+      <img src="/My_project/img/btn/back.png" alt="back">
+    </a>
+    <h1>
+      HTML
+    </h1>
+  </header>
+  <main>
+
+    <section class="css-tutorial-section">
+      
+      <!-- Main Section Title -->
+      <div class="tutorial-main-title">
+        <h2> ផ្នែកទី ៥៖ មូលដ្ឋានគ្រឹះ និងការបង្កើតគេហទំព័រដោយ HTML</h2>
+        <p>ស្វែងយល់ពីរបៀបបង្កើតគ្រោងឆ្អឹងគេហទំព័រដំបូងរបស់អ្នកដោយប្រើប្រាស់ HTML (HyperText Markup Language)</p>
+      </div>
+
+      <!-- Setup Container -->
+      <div class="steps-container">
+        <div class="step-card">
+          <h3>តើត្រូវទាញយកកម្មវិធីអ្វីខ្លះដើម្បីសរសេរ HTML?</h3>
+          <ul>
+            <li>ដូចគ្នាទៅនឹង CSS ដែរ HTML មិនទាមទារការទាញយកកម្មវិធីបកប្រែភាសាធំៗឡើយ។ វាដំណើរការដោយផ្ទាល់នៅលើ Web Browser (Chrome, Edge, Safari)។</li>
+            <li>អ្នកគ្រាន់តែទាញយក និងដំឡើងកម្មវិធីសរសេរកូដ <strong>Visual Studio Code (VS Code)</strong> រួចបង្កើត File ដែលមានកន្ទុយឈ្មោះ <code>.html</code> (ឧទាហរណ៍៖ <code>index.html</code>) ជាការស្រេច។</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Core Coding Concepts Grid -->
+      <div class="concepts-grid">
+        
+        <!-- Concept 1 -->
+        <div class="concept-card">
+          <h4>1. រចនាសម្ព័ន្ធគ្រឹះរបស់ HTML (HTML Document Structure)</h4>
+          <p>រាល់ File HTML ទាំងអស់ត្រូវតែចាប់ផ្តើមដោយការប្រកាសប្រភេទ Document និងមាន Tag មេធំៗដូចខាងក្រោម៖</p>
+          <pre><code class="language-html">&lt;!DOCTYPE html&gt;
+    &lt;html&gt;
+    <head>
+      <title>ចំណងជើងទំព័រ Web</title>
+    </head>
+    <body>
+      <!-- រាល់ទិន្នន័យបង្ហាញលើអេក្រង់គឺសរសេរនៅទីនេះ -->
+    </body>
+    &lt;/html&gt;</code></pre>
+        </div>
+
+        <!-- Concept 2 -->
+        <div class="concept-card">
+          <h4>2. Tag សម្រាប់ចំណងជើង និងកថាខណ្ឌ (Headings & Paragraphs)</h4>
+          <p>យើងប្រើប្រាស់ Tag <code>&lt;h1&gt;</code> ដល់ <code>&lt;h6&gt;</code> សម្រាប់ធ្វើជាចំណងជើង (ធំទៅតូច) និង Tag <code>&lt;p&gt;</code> សម្រាប់អត្ថបទធម្មតា។</p>
+          <pre><code class="language-html">&lt;h1&gt;ចំណងជើងធំបំផុត (Main Title)&lt;/h1&gt;
+    &lt;h2&gt;ចំណងជើងរង (Subtitle)&lt;/h2&gt;
+    &lt;p&gt;នេះគឺជាអត្ថបទកថាខណ្ឌធម្មតានៅលើគេហទំព័រ។&lt;/p&gt;</code></pre>
+        </div>
+
+        <!-- Concept 3 -->
+        <div class="concept-card">
+          <h4>3. ការបង្កើតតំណភ្ជាប់ និងការដាក់រូបភាព (Links & Images)</h4>
+          <p>Tag <code>&lt;a&gt;</code> ប្រើសម្រាប់បង្កើត Link ទៅកាន់ទំព័រផ្សេង ចំណែកឯ Tag <code>&lt;img&gt;</code> ប្រើសម្រាប់បង្ហាញរូបភាព។</p>
+          <pre><code class="language-html">&lt;!-- របៀបបង្កើត Link --&gt;
+    &lt;a href="https://www.google.com"&gt;ចូលទៅកាន់ Google&lt;/a&gt;
+
+    &lt;!-- របៀបដាក់រូបភាព --&gt;
+    &lt;img src="picture.jpg" alt="ពិពណ៌នារូបភាព"&gt;</code></pre>
+        </div>
+
+        <!-- Concept 4 -->
+        <div class="concept-card full-width">
+          <h4>4. ការបង្កើតបញ្ជីឈ្មោះ (Lists - Ordered & Unordered)</h4>
+          <p>យើងប្រើប្រាស់ <code>&lt;ul&gt;</code> សម្រាប់បញ្ជីដែលប្រើសញ្ញាចុចមូលៗ និង <code>&lt;ol&gt;</code> សម្រាប់បញ្ជីដែលមានលេខរៀបតាមលំដាប់លំដោយ។</p>
+          <pre><code class="language-html">&lt;!-- បញ្ជីគ្មានលំដាប់ (Unordered List) --&gt;
+    &lt;ul&gt;
+      &lt;li&gt;មេរៀន HTML&lt;/li&gt;
+      &lt;li&gt;មេរៀន CSS&lt;/li&gt;
+    &lt;/ul&gt;</code></pre>
+        </div>
+
+      </div>
+    </section>
+  </main>
+</body>
+</html>

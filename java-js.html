@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Javascript.khomrean.com</title>
+  <link rel="icon" href="/My_project/img/icon/js.png">
+  <link rel="stylesheet" href="My_project/style/java-js.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="btn-back">
+      <img src="/My_project/img/btn/back.png" alt="back">
+    </a>
+    <h1>
+      JAVASCRIPT
+    </h1>
+  </header>
+  <main>  
+    <section class="css-tutorial-section">
+      
+      <!-- Main Section Title -->
+      <div class="tutorial-main-title">
+        <h2> ផ្នែកទី ៦៖ មូលដ្ឋានគ្រឹះ និងការប្រើប្រាស់ JavaScript</h2>
+        <p>ស្វែងយល់ពីរបៀបបង្កើតគេហទំព័រឱ្យមានអន្តរកម្ម (Interactivity) និងដំណើរការឆ្លាតវៃដោយប្រើប្រាស់ JavaScript</p>
+      </div>
+
+      <!-- Setup Container -->
+      <div class="steps-container">
+        <div class="step-card">
+          <h3>តើត្រូវទាញយកកម្មវិធីអ្វីខ្លះដើម្បីរៀន JavaScript?</h3>
+          <ul>
+            <li>អ្នកមិនបាច់ដំឡើងកម្មវិធីបកប្រែកូដ (Compiler) ញ៉េរញ៉ៃឡើយ! JavaScript មានស្រាប់នៅក្នុង Web Browser ទាំងអស់ (ដូចជា Chrome, Edge, Firefox)។</li>
+            <li>អ្វីដែលអ្នកត្រូវការគឺកម្មវិធីសរសេរកូដ <strong>Visual Studio Code (VS Code)</strong> រួចបង្កើត File ដែលមានកន្ទុយឈ្មោះ <code>.js</code> (ឧទាហរណ៍៖ <code>script.js</code>)។</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Core Coding Concepts Grid -->
+      <div class="concepts-grid">
+        
+        <!-- Concept 1 -->
+        <div class="concept-card">
+          <h4>1. របៀបភ្ជាប់ JavaScript ទៅកាន់ HTML (External JS)</h4>
+          <p>វិធីសាស្ត្រល្អបំផុតគឺបង្កើត File <code>script.js</code> ដាច់ដោយឡែក រួចភ្ជាប់វាទៅខាងក្រោមបង្អស់នៃប្លុក <code>&lt;body&gt;</code> នៅក្នុង HTML។</p>
+          <pre><code class="language-js">&lt;body&gt;
+      &lt;!-- កូដ HTML របស់អ្នកនៅទីនេះ --&gt;
+
+      &lt;script src="script.js"&gt;&lt;/script&gt;
+    &lt;/body&gt;</code></pre>
+        </div>
+
+        <!-- Concept 2 -->
+        <div class="concept-card">
+          <h4>2. ការប្រកាសអថេរ (Variables: let & const)</h4>
+          <p>យើងប្រើ <code>let</code> សម្រាប់អថេរដែលអាចផ្លាស់ប្តូរតម្លៃបាន និងប្រើ <code>const</code> សម្រាប់អថេរថេរ (មិនអាចប្តូរតម្លៃបានឡើយ)។</p>
+          <pre><code class="language-js">let username = "Sokha";
+    username = "Dara"; // អាចប្តូរបាន
+
+    const pi = 3.14;
+    // pi = 3.15; // នឹងបង្ហាញ Error ភ្លាមៗ</code></pre>
+        </div>
+
+        <!-- Concept 3 -->
+        <div class="concept-card">
+          <h4>3. ការបង្កើតមុខងារដំណើរការ (Functions)</h4>
+          <p>Function គឺជាប្លុកកូដដែលបង្កើតឡើងដើម្បីបំពេញការងារអ្វីមួយ ហើយវាដំណើរការតែនៅពេលដែលយើងហៅ (Call) វាប៉ុណ្ណោះ។</p>
+          <pre><code class="language-js">function sayHello(name) {
+        return "សួស្តី " + name;
+    }
+
+    // របៀបហៅប្រើប្រាស់
+    console.log(sayHello("បងប្អូន"));</code></pre>
+        </div>
+
+        <!-- Concept 4 -->
+        <div class="concept-card full-width">
+          <h4>4. ការចាប់យក Element និងបង្កើតព្រឹត្តិការណ៍ (DOM Manipulation & Events)</h4>
+          <p>នេះជាចំណុចពិសេសរបស់ JS ដែលអនុញ្ញាតឱ្យយើងចាប់យក Tag ពី HTML មកបញ្ជា ឬផ្លាស់ប្តូរនៅពេលអ្នកប្រើប្រាស់ចុច (Click) លើប៊ូតុង។</p>
+          <pre><code class="language-js">// ចាប់យកប៊ូតុងពី HTML ដោយប្រើ Class
+    const myButton = document.querySelector('.btn-click');
+
+    // បង្កើតព្រឹត្តិការណ៍នៅពេលចុច (Click Event)
+    myButton.addEventListener('click', function() {
+        alert("អ្នកបានចុចលើប៊ូតុងនេះហើយ! ");
+    });</code></pre>
+        </div>
+
+      </div>
+    </section>
+  </main>
+</body>
+</html>
