@@ -729,7 +729,7 @@ body {
     display: flex;
     justify-content: center;
     flex-direction: column;
-    width: 60vw;
+    width: 90vw;
     height: 8vh;
     border-radius: 50px;
     background: linear-gradient(to right, #bdc3c7, #2c3e50);
@@ -737,7 +737,7 @@ body {
     border: 1px solid #f6f5f5;
     align-items: center;
     position: sticky;
-    left: 20%;
+    left: 6%;
     top: 20px;
     z-index: 1000;
   }
@@ -747,7 +747,6 @@ body {
     color: #161731;
     font-family: "Poppins", sans-serif;
     margin-right: 60px;
-    margin-bottom: 10px;
   }
   .titel span {
     font-size: 0.9rem;
@@ -768,7 +767,8 @@ body {
     justify-content: space-around;
     width: max-content;
     margin-right: 20px;
-    font-size: 0.8rem;
+    margin-bottom: 5px;
+    font-size: 0.9rem;
     font-weight: 300;
     color: #fff;
     text-decoration: none;
@@ -825,7 +825,7 @@ body {
     height: 1650px;
     flex-wrap: wrap;
     position: relative;
-    right: 40px;
+    right: 50px;
   }
 
   .product {
@@ -848,7 +848,7 @@ body {
   .box {
     display:flex;
     /* flex-wrap: wrap; */
-    width: 390px;
+    width: 370px;
     background: linear-gradient(to bottom, #00416a, #e4e5e6);
     margin-top: 50px;
     border: 2px solid #f3f3f3;
@@ -872,7 +872,7 @@ body {
   .img-box img {
     width: 400px;
     position: relative;
-    right: 120px;
+    right: 130px;
     bottom: 10px;
     border-radius: 12px;
   }
