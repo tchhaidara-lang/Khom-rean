@@ -257,15 +257,6 @@ body {
   transform: scale(1.1);
 }
 
-/*input field style*/
-#sig-up {
-  display: none;
-}
-
-#login {
-  display: none;
-}
-
 /*Profile (About Me) Style  */
 .profile {
   width: 90%;
@@ -276,7 +267,6 @@ body {
   border-radius: 20px;
   scroll-margin-top: 100px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
-
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
@@ -740,11 +730,11 @@ body {
     justify-content: center;
     flex-direction: column;
     width: 60vw;
-    height: 6vh;
+    height: 8vh;
     border-radius: 50px;
     background: linear-gradient(to right, #bdc3c7, #2c3e50);
     color: #fff;
-    border: 1px solid #000000;
+    border: 1px solid #f6f5f5;
     align-items: center;
     position: sticky;
     left: 20%;
@@ -752,19 +742,16 @@ body {
     z-index: 1000;
   }
   .titel {
-    display: flex;
     font-size: 0.5rem;
-    flex-direction: row;
-    justify-content: left;
     font-weight: 500;
     color: #161731;
     font-family: "Poppins", sans-serif;
-    margin-right: 50px;
+    margin-right: 60px;
+    margin-bottom: 10px;
   }
   .titel span {
     font-size: 0.9rem;
     font-weight: 700;
-    color: #161731;
   }
 
   .main-nav {
@@ -785,13 +772,6 @@ body {
     font-weight: 300;
     color: #fff;
     text-decoration: none;
-    font-family: "Poppins", sans-serif;
-    transition: underline 0.2s linear;
-  }
-
-  .nav:hover {
-    text-decoration: underline;
-    color: #00416a;
   }
 
   .container {
@@ -803,11 +783,11 @@ body {
     align-items: center;
     text-align: center;
     position: relative;
-    top: 50px;
+    top: 60px;
   }
 
   .name {
-    font-size: 1rem;
+    font-size: 1.2rem;
     font-weight: 700;
     color: #fff;
     text-shadow: 0px 0px 20px rgba(255, 255, 255, 0.5);
@@ -828,7 +808,7 @@ body {
     flex-direction: column;
     align-items: center;
     position: relative;
-    top: 90px;
+    top: 60px;
   }
 
   .txt-home {
@@ -842,8 +822,10 @@ body {
   /* product box style  */
   .product-contain {
     width: 100vw;
-    height: 2100px;
+    height: 1650px;
     flex-wrap: wrap;
+    position: relative;
+    right: 40px;
   }
 
   .product {
@@ -853,7 +835,6 @@ body {
     flex-direction: column;
     position: relative;
     top: 100px;
-    left: 85px;
   }
 
   .product2 {
@@ -862,11 +843,12 @@ body {
     flex-direction: column;
     position: relative;
     top: 100px;
-    left: 85px;
   }
 
   .box {
-    width: 250px;
+    display:flex;
+    /* flex-wrap: wrap; */
+    width: 390px;
     background: linear-gradient(to bottom, #00416a, #e4e5e6);
     margin-top: 50px;
     border: 2px solid #f3f3f3;
@@ -881,20 +863,27 @@ body {
     box-shadow: 0 0 20px 2px #00416a;
     transform: scale(1.05, 1.05);
   }
-
+  .img-box{
+    width: 300px;
+    height: 200px;
+    background-color: green;
+    overflow: hidden;
+  }
   .img-box img {
-    width: 250px;
+    width: 400px;
+    position: relative;
+    right: 120px;
+    bottom: 10px;
     border-radius: 12px;
   }
 
   .txt-box h3 {
     font-size: 1rem;
-    position: relative;
-    left: 15px;
+    margin-top: 10px;
   }
 
   .txt-box p {
-    width: 240px;
+    width: 235px;
     flex-wrap: wrap;
     text-align: left;
     font-size: 0.7rem;
@@ -917,34 +906,31 @@ body {
   }
 
   .html p {
-    width: 230px;
+    width: 225px;
   }
   .html .btn-box {
     position: relative;
-    top: 0px;
-    margin-top: 20px;
+    top: 15px;
   }
 
   .cpp .btn-box {
     position: relative;
-    top: 0px;
-    margin-top: 20px;
+    top: 15px;
   }
 
   .javascript .btn-box {
     position: relative;
-    top: 0px;
-    margin-top: 20px;
+    top: 15px;
   }
 
   .css .btn-box {
     position: relative;
-    top: 0px;
+    top: 25px;
   }
 
   .java .btn-box {
     position: relative;
-    top: 0px;
+    top: 25px;
   }
 
   .btn-box:hover {
@@ -1024,7 +1010,8 @@ body {
   /* --- Common Section Title Style --- */
   .section-title {
     text-align: center;
-    margin-bottom: 50px;
+    position: relative;
+    left: 25px;
   }
 
   .section-title h2 {
@@ -1032,6 +1019,8 @@ body {
     color: #fff;
     text-shadow: 0px 0px 20px rgba(255, 255, 255, 0.3);
     margin-bottom: 10px;
+    position: relative;
+    right: 30px;
   }
 
   .section-title p {
@@ -1039,23 +1028,18 @@ body {
     font-size: 0.7rem;
     color: #bdc3c7;
     font-weight: 300;
-    position: relative;
-    left: 20px;
   }
 
   /* info */
   .info-section1 {
     scroll-margin-top: 100px;
-    width: 300px;
-    position: relative;
-    left: 10px;
   }
 
   .info-card1 {
     background: #ffffff;
     border-radius: 12px;
     padding: 25px;
-    width: 250px;
+    width: 400px;
     min-width: 250px;
   }
 
