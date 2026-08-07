@@ -1087,7 +1087,7 @@ body {
     gap: 30px;
   }
 }
-/* កំណត់狀態ដើមមុនពេល Scroll ដល់ (បាត់ និងស្រុតចុះក្រោម) */
+/* កំណត់ស្ថានភាពដើមមុនពេល Scroll ដល់ (បាត់ និងស្រុតចុះក្រោម) */
 .animate-on-scroll {
   opacity: 0;
   transform: translateY(40px);

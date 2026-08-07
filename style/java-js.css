@@ -77,6 +77,18 @@ code.language-js {
   padding: 15px;
   overflow-x: auto;
 }
+/* កំណត់ស្ថានភាពដើមមុនពេល Scroll ដល់ (បាត់ និងស្រុតចុះក្រោម) */
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Class សម្រាប់បង្ហាញ Animation ពេល Scroll មកដល់ */
+.animate-on-scroll.show {
+  opacity: 1;
+  transform: translateY(0);
+}
 
 @media (max-width: 768px) {
   .css-tutorial-section .tutorial-main-title h2 {
