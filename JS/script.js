@@ -1,9 +1,12 @@
-// បង្កើត Observer សម្រាប់តាមដាន Object ពេល Scroll
+// បង្កើត Observer សម្រាប់តាមដាន Object ពេល Scroll ឡើង និង ចុះ
 const observer = new IntersectionObserver((entries) => {
   entries.forEach((entry) => {
-    // ប្រសិនបើ Object នោះបង្ហាញលើ Screen
     if (entry.isIntersecting) {
-      entry.target.classList.add('show'); // បន្ថែម Class show ដើម្បីឱ្យដើរ Animation
+      // ពេល Scroll មកដល់ -> បន្ថែម Class show ដើម្បីឱ្យដើរ Animation
+      entry.target.classList.add('show');
+    } else {
+      // ពេល Scroll ផុត -> ដក Class show ចេញវិញ ដើម្បីឱ្យវាដើរ Animation ម្តងទៀតពេល Scroll ត្រឡប់មកវិញ
+      entry.target.classList.remove('show');
     }
   });
 }, {
