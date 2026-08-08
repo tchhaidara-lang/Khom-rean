@@ -1089,7 +1089,7 @@ body {
 }
 /* កំណត់ស្ថានភាពដើមមុនពេល Scroll ដល់ (បាត់ និងស្រុតចុះក្រោម) */
 .animate-on-scroll {
-  opacity: 0;
+  opacity: 1;
   transform: translateY(40px);
   transition: all 2s cubic-bezier(0.16, 1, 0.3, 1);
 }
