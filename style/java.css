@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:
+    "Poppins", "Kantumruy Pro", "Khmer OS Battambang", "Khmer OS", sans-serif;
+}
+
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+  background: linear-gradient(to right, #232526, #414345);
+}
+
+.header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.btn-back img {
+  width: 35px;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.header h1 {
+  font-size: 1.6rem;
+  color: #fff;
+  text-shadow: 0 4px 20px #fff;
+}
+
+.css-tutorial-section {
+  width: 95%;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 10px;
+  color: #fff;
+}
+.css-tutorial-section h2,
+p {
+  margin-bottom: 15px;
+}
+.step-card h3,
+p {
+  margin-top: 15px;
+}
+code.language-java {
+  color: #f8a5c2;
+  font-family: "Consolas", "Courier New", Courier, monospace;
+  white-space: pre;
+}
+
+.concept-card {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  background: linear-gradient(to right, #232526, #414345);
+  border: 2px solid #232526;
+  margin-top: 30px;
+  padding-bottom: 20px;
+}
+
+.concept-card h4,
+.concept-card p {
+  margin-top: 25px;
+  margin-left: 15px;
+  margin-right: 15px;
+  line-height: 1.6;
+}
+
+.concept-card pre {
+  width: calc(100% - 30px);
+  height: auto;
+  min-height: 100px;
+  border-radius: 12px;
+  border: 2px solid #fff;
+  background: #000;
+  margin: 15px auto 0 auto;
+  padding: 15px;
+  overflow-x: auto;
+}
+/* កំណត់ស្ថានភាពដើមមុនពេល Scroll ដល់ (បាត់ និងស្រុតចុះក្រោម) */
+.animate-on-scroll {
+  opacity: 1;
+  transform: translateY(40px);
+  transition: all 2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Class សម្រាប់បង្ហាញ Animation ពេល Scroll មកដល់ */
+.animate-on-scroll.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+@media (max-width: 768px) {
+  .css-tutorial-section .tutorial-main-title h2 {
+    font-size: 1.6rem;
+  }
+}

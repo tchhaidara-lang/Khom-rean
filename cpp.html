@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CPP.khomrean.com</title>
+    <link rel="icon" href="img/icon/cpp.png" />
+    <link rel="stylesheet" href="style/cpp.css" />
+    <link rel="stylesheet" href="style/lesson.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-inner">
+        <a href="index.html" class="btn-back" aria-label="ត្រឡប់ទៅទំព័រដើម">
+          <span aria-hidden="true">←</span>
+          <span>ទំព័រដើម</span>
+        </a>
+        <a href="index.html" class="brand" aria-label="Khom Rean">
+          <span class="brand-mark">&lt;/&gt;</span>
+          <span>KHOM REAN</span>
+        </a>
+      </div>
+    </header>
+    <main>
+      <section class="css-tutorial-section animate-on-scroll">
+        <div class="tutorial-main-title animate-on-scroll">
+          <div class="lesson-tag">
+            <img src="img/icon/cpp.png" alt="" />
+            <span>មេរៀន C++ · ជំពូក ៧</span>
+          </div>
+          <h1>ផ្នែកទី ៧៖ របៀបទាញយក និងដំឡើង C++ គ្រឹះ</h1>
+          <p>
+            ណែនាំពីវិធីសាស្ត្រទាញយកកម្មវិធីបកប្រែកូដ (Compiler)
+            និងមូលដ្ឋានគ្រឹះនៃការសរសេរកូដ C++
+          </p>
+          <div class="lesson-details" aria-label="ព័ត៌មានមេរៀន">
+            <span><strong>4</strong> ប្រធានបទ</span>
+            <span><strong>20</strong> នាទី</span>
+            <span><strong>Beginner</strong></span>
+          </div>
+        </div>
+
+        <div class="steps-container animate-on-scroll">
+          <div class="step-card animate-on-scroll">
+            <div class="step-number">01</div>
+            <h3>ជំហានទី ១៖ ទាញយកកម្មវិធីបកប្រែកូដ (C++ Compiler)</h3>
+            <ul>
+              <li>
+                ភាសា C++ មិនអាចដំណើរការដោយគ្មាន Compiler នោះទេ។
+                សម្រាប់ប្រព័ន្ធប្រតិបត្តិការ Windows អ្នកត្រូវទាញយក
+                <strong>MinGW-w64</strong> (តាមរយៈកម្មវិធី MSYS2) ដើម្បីទទួលបាន
+                <code>g++</code> compiler។
+              </li>
+              <li>
+                បន្ទាប់ពីដំឡើងរួច អ្នកត្រូវយកផ្លូវ (Path) នៃថត
+                <code>bin</code> ទៅដាក់ក្នុង
+                <strong>Environment Variables</strong> របស់ Windows
+                ដើម្បីអាចហៅប្រើប្រាស់បានទូទាំងប្រព័ន្ធកុំព្យូទ័រ។
+              </li>
+            </ul>
+          </div>
+
+          <div class="step-card animate-on-scroll">
+            <div class="step-number">02</div>
+            <h3>ជំហានទី ២៖ រៀបចំកម្មវិធីសរសេរកូដ (Text Editor)</h3>
+            <ul>
+              <li>
+                បើកកម្មវិធី
+                <strong>Visual Studio Code (VS Code)</strong> រួចចូលទៅកាន់ផ្នែក
+                Extensions (Ctrl+Shift+X)។
+              </li>
+              <li>
+                ស្វែងរក និងដំឡើង Extension ឈ្មោះថា <strong>"C/C++"</strong> របស់
+                Microsoft និង <strong>"Code Runner"</strong> ដើម្បីងាយស្រួលចុច
+                Run កូដដោយផ្ទាល់។
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="section-heading">
+          <div>
+            <span>លំហាត់ និងគោលគំនិត</span>
+            <h2>មូលដ្ឋានគ្រឹះ C++</h2>
+          </div>
+          <div class="heading-line"></div>
+        </div>
+
+        <div class="concepts-grid animate-on-scroll">
+          <div class="concept-card animate-on-scroll">
+            <div class="concept-head">
+              <span class="concept-number">01</span>
+              <h3>រចនាសម្ព័ន្ធកូដដំបូង (Hello World)</h3>
+            </div>
+            <p>
+              គ្រប់កម្មវិធី C++ ទាំងអស់ត្រូវតែមានមុខងារចម្បងមួយឈ្មោះថា
+              <code>main()</code> ដែលជាចំណុចចាប់ផ្តើមដំណើរការនៃកូដ។
+            </p>
+            <pre><code class="language-cpp">#include &lt;iostream&gt;
+    using namespace std;
+
+    int main() {
+        cout << "Hello, World!" << endl;
+        return 0;
+    }</code></pre>
+          </div>
+
+          <div class="concept-card">
+            <div class="concept-head">
+              <span class="concept-number">02</span>
+              <h3>ការប្រកាសអថេរ និងទទួលទិន្នន័យ (Variables &amp; Input)</h3>
+            </div>
+            <p>
+              យើងប្រើប្រាស់
+              <code>cin</code> ដើម្បីទទួលទិន្នន័យដែលអ្នកប្រើប្រាស់វាយបញ្ចូលពី
+              Keyboard និងប្រើ <code>cout</code> ដើម្បីបង្ហាញលទ្ធផលចេញមកវិញ។
+            </p>
+            <pre><code class="language-cpp">int age;
+    cout << "Enter your age: ";
+    cin >> age; // ទទួលយកតម្លៃពីអ្នកប្រើប្រាស់
+
+    cout << "Your age is: " << age;</code></pre>
+          </div>
+
+          <div class="concept-card">
+            <div class="concept-head">
+              <span class="concept-number">03</span>
+              <h3>លក្ខខណ្ឌត្រួតពិនិត្យ (If-Else)</h3>
+            </div>
+            <p>
+              ប្រើសម្រាប់ធ្វើការសម្រេចចិត្តក្នុងកម្មវិធី ទៅតាមលក្ខខណ្ឌពិត (True)
+              ឬមិនពិត (False)។
+            </p>
+            <pre><code class="language-cpp">int score = 75;
+
+    if (score >= 50) {
+        cout << "Passed!" << endl;
+    } else {
+        cout << "Failed!" << endl;
+    }</code></pre>
+          </div>
+
+          <div class="concept-card full-width">
+            <div class="concept-head">
+              <span class="concept-number">04</span>
+              <h3>រង្វិលជុំ (While Loop)</h3>
+            </div>
+            <p>
+              រង្វិលជុំ <code>while</code> នឹងបន្តធ្វើការងារដដែលៗ
+              ដរាបណាលក្ខខណ្ឌនៅក្នុងវង់ក្រចកនៅតែត្រឹមត្រូវ។
+            </p>
+            <pre><code class="language-cpp">int i = 1;
+
+    while (i <= 5) {
+        cout << "Count: " << i << endl;
+        i++; // បង្កើនតម្លៃ i ម្តងមួយៗ
+    }</code></pre>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="JS/script.js"></script>
+  </body>
+</html>

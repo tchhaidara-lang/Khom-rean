@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>css.khomrean.com</title>
+    <link rel="icon" href="img/icon/css.png" />
+    <link rel="stylesheet" href="style/css.css" />
+    <link rel="stylesheet" href="style/lesson.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <a href="index.html" class="btn-back">
+        <img src="img/btn/back.png" alt="back" />
+      </a>
+      <h1>CSS</h1>
+    </header>
+    <main>
+      <!-- ================= CSS TUTORIAL SECTION ================= -->
+      <section class="css-tutorial-section animate-on-scroll">
+        <!-- Main Section Title -->
+        <div class="tutorial-main-title animate-on-scroll">
+          <h2>ផ្នែកទី ៣៖ មូលដ្ឋានគ្រឹះ និងការប្រើប្រាស់ CSS</h2>
+          <p>
+            ស្វែងយល់ពីរបៀបរចនាគេហទំព័រឱ្យមានសោភ័ណភាព និងទាក់ទាញដោយប្រើប្រាស់ CSS
+            (Cascading Style Sheets)
+          </p>
+        </div>
+
+        <!-- Setup Container -->
+        <div class="steps-container animate-on-scroll">
+          <div class="step-card">
+            <h3>តើត្រូវទាញយកអ្វីខ្លះដើម្បីរៀន CSS?</h3>
+            <ul>
+              <li>
+                អ្នកមិនចាំបាច់ទាញយកកម្មវិធីអ្វីបន្ថែមសម្រាប់ដំណើរការ CSS ឡើយ!
+                វាដំណើរការដោយស្វ័យប្រវត្តិនៅលើកម្មវិធីទុករុករក (Web Browser)
+                ដូចជា Google Chrome, Microsoft Edge ឬ Firefox។
+              </li>
+              <li>
+                អ្វីដែលអ្នកត្រូវមាន គឺកម្មវិធីសរសេរកូដដ៏មានប្រជាប្រិយភាព
+                <strong>Visual Studio Code (VS Code)</strong>
+                ដើម្បីងាយស្រួលក្នុងការគ្រប់គ្រងកូដ HTML និង CSS រួមគ្នា។
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Core Coding Concepts Grid -->
+        <div class="concepts-grid animate-on-scroll">
+          <!-- Concept 1 -->
+          <div class="concept-card animate-on-scroll">
+            <h4>1. របៀបភ្ជាប់ CSS ទៅកាន់ HTML (External CSS)</h4>
+            <p>
+              វិធីសាស្ត្រដ៏ល្អបំផុតគឺការបង្កើត File
+              <code>style.css</code> ដាច់ដោយឡែក រួចភ្ជាប់វាទៅក្នុងប្លុក
+              <code>&lt;head&gt;</code> នៃ File HTML របស់អ្នក។
+            </p>
+            <pre><code class="language-html">&lt;head&gt;
+  &lt;link rel="stylesheet" href="style.css"&gt;
+&lt;/head&gt;</code></pre>
+          </div>
+
+          <!-- Concept 2 -->
+          <div class="concept-card animate-on-scroll">
+            <h4>2. រចនាសម្ព័ន្ធគ្រឹះរបស់ CSS (CSS Syntax)</h4>
+            <p>
+              កូដ CSS ផ្សំឡើងដោយ <strong>Selector</strong> (ដើម្បីជ្រើសរើស Tag
+              ដែលត្រូវរចនា) និងប្លុកប្រកាសលក្ខណៈ (Property និង Value)។
+            </p>
+            <pre><code class="language-css">h1 {
+  color: #00d2fc;      /* ប្តូរពណ៌អក្សរ */
+  font-size: 24px;     /* ប្តូរទំហំអក្សរ */
+  text-align: center;  /* ដាក់អក្សរនៅកណ្តាល */
+}</code></pre>
+          </div>
+
+          <!-- Concept 3 -->
+          <div class="concept-card">
+            <h4>3. CSS Box Model (Margin, Padding, Border)</h4>
+            <p>
+              ធាតុ (Element) នីមួយៗនៅលើ Web គឺប្រៀបដូចជាប្រអប់មួយ។
+              យើងប្រើវាដើម្បីបង្កើតគម្លាត និងកំណត់ទំហំ។
+            </p>
+            <pre><code class="language-css">.box {
+  width: 300px;
+  padding: 20px;   /* គម្លាតពីខាងក្នុងប្រអប់ */
+  margin: 15px;    /* គម្លាតពីខាងក្រៅប្រអប់ */
+  border: 1px solid #fff;
+}</code></pre>
+          </div>
+
+          <!-- Concept 4 -->
+          <div class="concept-card">
+            <h4>4. ការផ្លាស់ប្តូរពណ៌ Background</h4>
+            <p>
+              អ្នកអាចកំណត់ពណ៌ធម្មតា ឬប្រើប្រាស់ពណ៌លាយ (Gradient)
+              ដើម្បីធ្វើឱ្យគេហទំព័ររបស់អ្នកមើលទៅកាន់តែទំនើប។
+            </p>
+            <pre><code class="language-css">body {
+  background-color: #0f172a; 
+  /* ឬប្រើ Gradient លាយពណ៌ */
+  background: linear-gradient(to right, #0f2027, #203a43);
+}</code></pre>
+          </div>
+
+          <!-- Concept 5 -->
+          <div class="concept-card full-width">
+            <h4>5. Flexbox សម្រាប់រៀបចំ Layout (Responsive Layout)</h4>
+            <p>
+              ជួយតម្រៀបប្រអប់ ឬប្លុកព័ត៌មានឱ្យរៀបរយជាជួរ ដេក ឬឈរ
+              និងការពារកុំឱ្យធ្លាយរត់ជាន់គ្នាពេលមើលលើទូរសព្ទដៃ។
+            </p>
+            <pre><code class="language-css">.container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;       /* ចុះបន្ទាត់ស្វ័យប្រវត្តិនៅលើអេក្រង់តូច */
+  justify-content: center;
+  gap: 20px;             /* គម្លាតរវាងប្រអប់នីមួយៗ */
+}</code></pre>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="JS/script.js"></script>
+  </body>
+</html>
