@@ -23,6 +23,96 @@ body {
     var(--lesson-cream);
 }
 
+.theme-toggle {
+  height: 40px;
+  order: 1;
+  margin-left: auto;
+  margin-right: 12px;
+  padding: 0 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid var(--lesson-line);
+  border-radius: 10px;
+  color: var(--lesson-navy);
+  background: #edf2ff;
+  font-size: .82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .18s ease;
+}
+
+.theme-toggle:hover {
+  color: #fff;
+  background: var(--lesson-blue);
+  border-color: var(--lesson-blue);
+}
+
+.theme-toggle-icon {
+  min-width: 14px;
+  font-size: 1rem;
+  line-height: 1;
+}
+
+body.dark-mode {
+  --lesson-cream: #0b1323;
+  --lesson-line: #263650;
+  --lesson-muted: #a9b5c7;
+  --lesson-navy: #dce6f5;
+  --lesson-code: #09111f;
+  color: #dce6f5;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(85, 130, 255, 0.16), transparent 28rem),
+    var(--lesson-cream);
+}
+
+body.dark-mode .header {
+  background: rgba(17, 29, 49, .92);
+  border-bottom-color: #263650;
+}
+
+body.dark-mode .header .btn-back,
+body.dark-mode .theme-toggle {
+  color: #dce6f5;
+  background: #17243a;
+  border-color: #263650;
+}
+
+body.dark-mode .step-card,
+body.dark-mode .lesson-card,
+body.dark-mode .code-example,
+body.dark-mode .section {
+  background: #111d31;
+  border-color: #263650;
+  color: #dce6f5;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, .22);
+}
+
+body.dark-mode .step-card p,
+body.dark-mode .step-card li,
+body.dark-mode .tutorial-main-title p {
+  color: #b8c5da;
+}
+
+body.dark-mode pre,
+body.dark-mode code {
+  color: #dce6f5;
+  background: var(--lesson-code);
+}
+
+@media (max-width: 640px) {
+  .theme-toggle {
+    width: 40px;
+    margin-right: 8px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .theme-toggle-label {
+    display: none;
+  }
+}
+
 .header {
   position: sticky;
   top: 0;
@@ -38,7 +128,7 @@ body {
 
 .header .btn-back {
   order: 2;
-  margin-left: auto;
+  margin-left: 12px;
   width: 44px;
   height: 44px;
   display: grid;
