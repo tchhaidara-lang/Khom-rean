@@ -103,7 +103,9 @@ body.dark-mode .img-box {
 body.dark-mode .profile-image {
   border-color: #263650;
 }
-
+body.dark-mode h2,h1{
+  color: #f6f7fb;
+}
 .main-header {
   position: sticky;
   top: 18px;
